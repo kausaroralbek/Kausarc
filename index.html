@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Results summary component</title>
+
+    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+    <style>
+      body {
+        font-size: 16px;
+        background-color: hsl(221, 100%, 96%);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 600px;
+      }
+      .container {
+        background-color: hsl(0, 0%, 100%);
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+        width: 550px;
+        height: 350px;
+        text-align: center;
+        flex-direction: row;
+        border-radius: 30px;
+      }
+      .container1 {
+        background-color: hsl(241, 60%, 50%);
+        height: 350px;
+        width: 50%;
+        border-radius: 30px;
+      }
+      .circle {
+        border-radius: 50%;
+        display: inline-block;
+
+        background-color: rgba(86, 33, 202, 0.648);
+        width: 130px;
+        height: 130px;
+      }
+
+      .summary {
+        height: 350px;
+        display: flex;
+
+        justify-content: right;
+        align-items: center;
+        flex-direction: column;
+      }
+      p {
+        color: rgb(236, 248, 244);
+      }
+      .reaction {
+        color: hsl(0, 100%, 67%);
+        background-color: lightpink;
+        width: 230px;
+        height: 35px;
+        margin-left: 15px;
+        padding: 3px;
+        display: flex;
+        justify-content: space-evenly;
+        margin-bottom: 15px;
+        align-items: center;
+        border-radius: 13px;
+      }
+      .NOW {
+        color: hsl(39, 100%, 56%);
+        background-color: rgb(243, 231, 141);
+        width: 230px;
+        height: 35px;
+        margin-left: 15px;
+        padding: 3px;
+        display: flex;
+        justify-content: space-evenly;
+        margin-bottom: 15px;
+        align-items: center;
+        border-radius: 13px;
+      }
+      .verbal {
+        color: hsl(166, 100%, 37%);
+        background-color: rgb(185, 248, 191);
+        width: 230px;
+        height: 35px;
+        margin-left: 15px;
+        padding: 3px;
+        display: flex;
+        justify-content: space-evenly;
+        margin-bottom: 15px;
+        align-items: center;
+        border-radius: 13px;
+      }
+      .container2 {
+        color: hsl(234, 69%, 47%);
+        background-color: rgb(180, 209, 226);
+        width: 230px;
+        height: 35px;
+        margin-left: 15px;
+        padding: 3px;
+        display: flex;
+        justify-content: space-evenly;
+        margin-bottom: 15px;
+        align-items: center;
+        border-radius: 13px;
+      }
+
+      h1 {
+        color: white;
+      }
+      h2 {
+        margin-right: 110px;
+      }
+      .continue {
+        background-color: hsl(224, 30%, 27%);
+        color: white;
+        padding: 2px;
+        width: 240px;
+        height: 40px;
+        margin-left: 20px;
+        border-radius: 80px;
+        border: 5px;
+        margin-top: 8px;
+      }
+      .continue:hover {
+        background-color: hsl(241, 100%, 89%);
+      }
+      .texx {
+        color: lightsteelblue;
+      }
+      .bold {
+        color: hsl(224, 30%, 27%);
+      }
+      .summary strong {
+        color: rgb(36, 35, 35);
+      }
+      .handret {
+        padding: 1px;
+      }
+      .top {
+        padding: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="container1">
+        <p class="top">Your Result</p>
+        <div class="circle">
+          <h1>76</h1>
+          <p class="handret">of 100</p>
+        </div>
+        <h1>Great</h1>
+        <p class="texx">
+          You scored higher than 65% of<br />
+          the people who have taken <br />these tests. /p>
+        </p>
+      </div>
+
+      <div class="summary">
+        <h2>Summary</h2>
+        <div class="reaction">
+          <img src="assets/images/icon-reaction.svg" />
+          <h3>Reaction</h3>
+          <p class="bold"><strong>80</strong> /100</p>
+        </div>
+        <div class="NOW">
+          <img src="assets/images/icon-memory.svg " />
+          <h3>Memory</h3>
+
+          <p class="bold"><strong> 92</strong> /100</p>
+        </div>
+
+        <div class="verbal">
+          <img src="assets/images/icon-verbal.svg" />
+          <h3>Verbal</h3>
+
+          <p class="bold"><strong>61</strong>/100</p>
+        </div>
+        <div class="container2">
+          <img src="assets/images/icon-visual.svg  " />
+          <h3>Visual</h3>
+          <p class="bold"><strong> 73</strong>/100</p>
+        </div>
+        <button class="continue">Continue</button>
+      </div>
+    </div>
+  </body>
+</html>
